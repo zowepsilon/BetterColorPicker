@@ -1,3 +1,8 @@
+#pragma once
+
+#include <Geode/Geode.hpp>
+using namespace geode::prelude;
+
 using ColorChangedCallback = std::function<void(cocos2d::ccColor3B)>;
 
 class BetterColorPicker : public cocos2d::extension::CCControl {

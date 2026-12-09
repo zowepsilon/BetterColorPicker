@@ -269,7 +269,7 @@ void loadPickerShader() {
 #ifdef GEODE_IS_ANDROID
     auto shaderPath = Mod::get()->getResourcesDir() / "picker_android.fsh";
 #else
-    std::filesystem::path shaderPath = Mod::get()->getResourcesDir() / "picker_main.fsh";
+    auto shaderPath = Mod::get()->getResourcesDir() / "picker_main.fsh";
 #endif
 
     GEODE_UNWRAP_OR_ELSE(shaderCode, _err, geode::utils::file::readString(shaderPath)) {
